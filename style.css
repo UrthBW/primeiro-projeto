@@ -1,6 +1,9 @@
 /* Configurações gerais da página */
 body {
  font-family: Arial, sans-serif;
+ min-height: 100vh;
+ display: flex;
+ flex-direction: column;
  margin: 0;
  padding: 0;
  background-color: #f0f2f5;
@@ -15,8 +18,9 @@ header {
 /* Área principal do conteúdo */
 main {
  background-color: white;
+ flex: 1;
  margin: 30px auto;
- padding: 30px;
+ padding: 20vh;
  width: 80%;
  max-width: 600px;
  border-radius: 10px;
@@ -27,7 +31,7 @@ button {
  color: white;
  border: none;
  padding: 12px 25px;
- border-radius: 5px;
+ border-radius: 20px;
  cursor: pointer;
 }
 /* Aparência do botão quando o mouse passa sobre ele */
